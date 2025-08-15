@@ -21,6 +21,7 @@ export async function submitContribution(values: z.infer<typeof formSchema>) {
     console.error('Error sending email:', error);
     // In production, you'd want to log this error to a service.
     // Avoid sending detailed error messages to the client for security.
-    return { success: false, message: 'Failed to send message due to a server error.' };
+    const errorMessage = error instanceof Error ? error.message : 'An unknown error occurred.';
+    return { success: false, message: `Failed to send message. Server Error: ${errorMessage}` };
   }
 }
