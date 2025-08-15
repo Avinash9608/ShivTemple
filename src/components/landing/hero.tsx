@@ -8,7 +8,7 @@ export function Hero() {
         className="absolute inset-0 bg-cover bg-center" 
         style={{backgroundImage: "url('https://placehold.co/1600x900.png')",
       }}
-        data-ai-hint="temple silhouette"
+        data-ai-hint="rajasthan temple"
       ></div>
       
       <div className="relative z-20 container mx-auto px-4">
