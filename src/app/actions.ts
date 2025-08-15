@@ -2,6 +2,9 @@
 
 import * as z from 'zod';
 import nodemailer from 'nodemailer';
+import dotenv from 'dotenv';
+
+dotenv.config();
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'कृपया अपना नाम दर्ज करें।' }),
@@ -22,7 +25,7 @@ export async function submitContribution(values: z.infer<typeof formSchema>) {
   const transporter = nodemailer.createTransport({
     host: process.env.EMAIL_HOST,
     port: Number(process.env.EMAIL_PORT),
-    secure: Number(process.env.EMAIL_PORT) === 465, // true for 465, false for other ports
+    secure: Number(process.env.EMAIL_PORT) === 465,
     auth: {
       user: process.env.EMAIL_USER,
       pass: process.env.EMAIL_PASS,
