@@ -11,7 +11,7 @@ export function Hero() {
         layout="fill"
         objectFit="cover"
         className="absolute inset-0"
-        data-ai-hint="indian temple"
+        data-ai-hint="indian temple architecture"
       />
       
       <div className="relative z-20 container mx-auto px-4">
