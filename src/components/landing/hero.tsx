@@ -6,9 +6,9 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/50 z-10"></div>
       <div 
         className="absolute inset-0 bg-cover bg-center" 
-        style={{backgroundImage: "url('https://placehold.co/1600x900.png')",
+        style={{backgroundImage: "url('https://placehold.co/1170x780.png')",
       }}
-        data-ai-hint="rajasthan temple"
+        data-ai-hint="indian temple"
       ></div>
       
       <div className="relative z-20 container mx-auto px-4">
