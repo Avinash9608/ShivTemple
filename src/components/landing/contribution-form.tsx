@@ -24,7 +24,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-
+import { submitContribution } from "@/app/actions";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "कृपया अपना नाम दर्ज करें।" }),
@@ -45,13 +45,21 @@ export function ContributionForm() {
     },
   });
 
-  function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
-    toast({
-      title: "योगदान के लिए धन्यवाद!",
-      description: "आपका संदेश सफलतापूर्वक भेज दिया गया है। हम जल्द ही आपसे संपर्क करेंगे।",
-    });
-    form.reset();
+  async function onSubmit(values: z.infer<typeof formSchema>) {
+    const result = await submitContribution(values);
+    if (result.success) {
+      toast({
+        title: "योगदान के लिए धन्यवाद!",
+        description: "हमारी टीम आपसे संपर्क करेगी",
+      });
+      form.reset();
+    } else {
+      toast({
+        title: "Error",
+        description: result.message,
+        variant: "destructive",
+      });
+    }
   }
 
   return (
