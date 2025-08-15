@@ -2,6 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { ShivaOutline } from "@/components/landing/shiva-outline";
+import Image from 'next/image';
 
 export function Hero() {
   return (
@@ -11,13 +12,7 @@ export function Hero() {
       
       <div className="relative z-20 container mx-auto px-4">
         <p className="text-lg md:text-xl mb-4 font-headline">(ॐ नमः शिवाय)</p>
-        <h1 className="text-4xl md:text-6xl font-bold font-headline mb-4 leading-tight text-primary drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]">
-          आइए, मिलकर शिवधाम को उसके गौरवमयी स्वरूप में पुनः स्थापित करें
-        </h1>
-        <p className="text-lg md:text-2xl max-w-3xl mx-auto mb-8 text-white/90 drop-shadow-[0_1px_1px_rgba(0,0,0,0.8)]">
-          लखना का प्राचीन शिव मंदिर, जो सदियों से हमारी आस्था का आधार है, आज पुनर्निर्माण के पावन चरण में है। आपके सहयोग से यह कार्य शीघ्र पूर्ण हो सकता है।
-        </p>
-        <div className="flex justify-center gap-4">
+        <div className="flex justify-center gap-4 mt-8">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold" onClick={() => document.getElementById('contribution-form')?.scrollIntoView({ behavior: 'smooth' })}>
             मैं योगदान देना चाहता हूँ
           </Button>
