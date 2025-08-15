@@ -28,7 +28,7 @@ export function Hero() {
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold" onClick={() => document.getElementById('contribution-form')?.scrollIntoView({ behavior: 'smooth' })}>
             मैं योगदान देना चाहता हूँ
           </Button>
-          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 font-bold" onClick={() => document.getElementById('history')?.scrollIntoView({ behavior: 'smooth' })}>
+          <Button size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/10 font-bold" onClick={() => document.getElementById('history')?.scrollIntoView({ behavior: 'smooth' })}>
             अधिक जानकारी
           </Button>
         </div>
