@@ -1,10 +1,19 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export function Hero() {
   return (
-    <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white bg-cover bg-center" style={{backgroundImage: "url('https://placehold.co/1600x900.png')"}}>
+    <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white">
+      <Image
+        src="https://placehold.co/1600x900.png"
+        alt="Shiva statue"
+        layout="fill"
+        objectFit="cover"
+        className="z-0"
+        data-ai-hint="shiva statue"
+      />
       <div className="absolute inset-0 bg-black/50 z-10"></div>
       
       <div className="relative z-20 container mx-auto px-4">
