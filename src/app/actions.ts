@@ -2,7 +2,7 @@
 
 import type * as z from 'zod';
 import { sendContributionEmail } from '@/lib/nodemailer';
-import { formSchema } from '@/components/landing/contribution-form';
+import { formSchema } from '@/lib/schemas';
 
 
 export async function submitContribution(values: z.infer<typeof formSchema>) {
