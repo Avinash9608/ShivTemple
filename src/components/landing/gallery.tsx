@@ -10,7 +10,7 @@ const images = [
     caption: "पुराना मंदिर",
   },
   {
-    src: "https://placehold.co/600x400.png",
+    src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755282315/progression4_vftyh1.jpg",
     alt: "पुनर्निर्माण कार्य",
     hint: "temple construction",
     caption: "पुनर्निर्माण कार्य",
