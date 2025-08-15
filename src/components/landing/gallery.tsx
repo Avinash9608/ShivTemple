@@ -1,9 +1,10 @@
+
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
 const images = [
   {
-    src: "https://placehold.co/600x400.png",
+    src: "https://lh3.googleusercontent.com/gps-cs-s/AC9h4nobaj1RMzKfEpCb5VBQwKkGBj_yf6l7c16nZvrxvBPr3BqlNHmCrCk0zJl-7qnvSaU6Tp5iw8bpdF8oWLBPMmob5SXaA3sNOs-rXuEFlnyzx3x5lAO6EdofS1IUXAYT8zBo_lA2BA=w408-h725-k-no",
     alt: "पुराना मंदिर",
     hint: "old temple",
     caption: "पुराना मंदिर",
