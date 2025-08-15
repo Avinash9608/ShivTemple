@@ -16,10 +16,10 @@ const images = [
     caption: "पुनर्निर्माण कार्य",
   },
   {
-    src: "https://placehold.co/600x400.png",
+    src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755282588/progession2_hznerb.jpg",
     alt: "भावी मंदिर का डिज़ाइन",
     hint: "temple design",
-    caption: "भावी मंदिर का डिज़ाइन",
+    caption: "भावी मंदिर का डिज़ाइन (मुख्य मंदिर का शीर्ष दृश्य)",
   },
 ];
 
