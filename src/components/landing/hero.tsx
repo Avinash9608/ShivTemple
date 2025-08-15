@@ -1,15 +1,18 @@
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export function Hero() {
   return (
     <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white">
       <div className="absolute inset-0 bg-black/50 z-10"></div>
-      <div 
-        className="absolute inset-0 bg-cover bg-center" 
-        style={{backgroundImage: "url('https://placehold.co/1600x900.png')",
-      }}
+      <Image
+        src="https://placehold.co/1600x900.png"
+        alt="Ancient Indian Temple"
+        layout="fill"
+        objectFit="cover"
+        className="absolute inset-0"
         data-ai-hint="indian temple"
-      ></div>
+      />
       
       <div className="relative z-20 container mx-auto px-4">
         <p className="text-lg md:text-xl mb-4 font-headline">(ॐ नमः शिवाय)</p>
