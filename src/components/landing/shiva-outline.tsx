@@ -23,7 +23,7 @@ export function ShivaOutline({ className }: { className?: string }) {
           <style>
             {`
               .path, .path-2 {
-                stroke: hsl(var(--primary));
+                stroke: white;
                 stroke-miterlimit: 10;
                 fill: none;
                 filter: url(#glow);
