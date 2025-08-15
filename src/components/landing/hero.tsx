@@ -1,18 +1,11 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
-import Image from "next/image";
 
 export function Hero() {
   return (
-    <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white">
+    <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white bg-cover bg-center" style={{backgroundImage: "url('https://placehold.co/1600x900.png')"}}>
       <div className="absolute inset-0 bg-black/50 z-10"></div>
-      <Image
-        src="https://placehold.co/1600x900.png"
-        alt="Ancient Indian Temple"
-        layout="fill"
-        objectFit="cover"
-        className="absolute inset-0"
-        data-ai-hint="indian temple architecture"
-      />
       
       <div className="relative z-20 container mx-auto px-4">
         <p className="text-lg md:text-xl mb-4 font-headline">(ॐ नमः शिवाय)</p>
@@ -23,10 +16,10 @@ export function Hero() {
           लखना का प्राचीन शिव मंदिर, जो सदियों से हमारी आस्था का आधार है, आज पुनर्निर्माण के पावन चरण में है। आपके सहयोग से यह कार्य शीघ्र पूर्ण हो सकता है।
         </p>
         <div className="flex justify-center gap-4">
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold">
+          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold" onClick={() => document.getElementById('contribution-form')?.scrollIntoView({ behavior: 'smooth' })}>
             मैं योगदान देना चाहता हूँ
           </Button>
-          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 font-bold">
+          <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 font-bold" onClick={() => document.getElementById('history')?.scrollIntoView({ behavior: 'smooth' })}>
             अधिक जानकारी
           </Button>
         </div>
