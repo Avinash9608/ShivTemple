@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-center text-white">
       <Image
-        src="https://placehold.co/1600x900.png"
+        src="https://images.unsplash.com/photo-1609609830354-8f615d61b9c8?w=1600&h=900&fit=crop"
         alt="Shiva statue"
         layout="fill"
         objectFit="cover"
