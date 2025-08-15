@@ -20,15 +20,15 @@ export function Contact() {
             <div className="flex flex-col items-center">
               <Phone className="h-10 w-10 mb-4 text-accent" />
               <h3 className="font-bold text-lg mb-2">संपर्क</h3>
-              <a href="tel:9899999999" className="text-muted-foreground hover:text-primary">
-                📞 98XX-XXX-XXX
+              <a href="tel:7488813489" className="text-muted-foreground hover:text-primary">
+                📞 7488813489
               </a>
             </div>
             <div className="flex flex-col items-center">
               <Mail className="h-10 w-10 mb-4 text-accent" />
               <h3 className="font-bold text-lg mb-2">ईमेल</h3>
-              <a href="mailto:shivmandirlakhna@example.com" className="text-muted-foreground hover:text-primary break-all">
-                shivmandirlakhna@example.com
+              <a href="mailto:avinash25di@gmail.com" className="text-muted-foreground hover:text-primary break-all">
+                avinash25di@gmail.com
               </a>
             </div>
           </CardContent>
