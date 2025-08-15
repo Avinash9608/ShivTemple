@@ -12,7 +12,7 @@ export function Hero() {
       <div className="relative z-20 container mx-auto px-4">
         <div className="flex justify-between items-center w-full">
             <p className="text-lg md:text-xl font-headline">(ॐ नमः शिवाय)</p>
-            <div className="flex gap-4">
+            <div className="flex flex-col gap-4">
                 <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold" onClick={() => document.getElementById('contribution-form')?.scrollIntoView({ behavior: 'smooth' })}>
                     मैं योगदान देना चाहता हूँ
                 </Button>
