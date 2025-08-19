@@ -1,7 +1,19 @@
 
 "use client";
 
-import { TriangleAlert } from "lucide-react";
+import Image from "next/image";
+
+const developmentImages = [
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579324/m1_agjadf.jpg", alt: "विकास कार्य की तस्वीर 1", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579325/m2_jrbzue.jpg", alt: "विकास कार्य की तस्वीर 2", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579329/m3_ouych5.jpg", alt: "विकास कार्य की तस्वीर 3", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579326/m4_l5n8d4.jpg", alt: "विकास कार्य की तस्वीर 4", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579326/m5_gygbys.jpg", alt: "विकास कार्य की तस्वीर 5", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579329/m6_udfqg4.jpg", alt: "विकास कार्य की तस्वीर 6", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579328/m7_atcuvj.jpg", alt: "विकास कार्य की तस्वीर 7", hint: "temple construction" },
+    { src: "https://res.cloudinary.com/dfdtdqumn/image/upload/v1755579327/m8_ekycko.jpg", alt: "विकास कार्य की तस्वीर 8", hint: "temple construction" },
+];
+
 
 export function Status() {
   return (
@@ -25,8 +37,27 @@ export function Status() {
                         </p>
                     </div>
                 </div>
+
+                <div className="mt-12">
+                    <h3 className="text-2xl font-bold font-headline text-center text-primary mb-6">विकास कार्य की वर्तमान तस्वीरें</h3>
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        {developmentImages.map((image, index) => (
+                            <div key={index} className="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                                <Image
+                                    src={image.src}
+                                    alt={image.alt}
+                                    width={400}
+                                    height={400}
+                                    className="w-full h-auto object-cover aspect-square"
+                                    data-ai-hint={image.hint}
+                                />
+                            </div>
+                        ))}
+                    </div>
+                </div>
             </div>
         </div>
     </section>
   );
 }
+
