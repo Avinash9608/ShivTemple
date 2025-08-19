@@ -1,5 +1,6 @@
 import { Header } from "@/components/landing/header";
 import { Hero } from "@/components/landing/hero";
+import { AboutTemple } from "@/components/landing/about-temple";
 import { HistoryTimeline } from "@/components/landing/history-timeline";
 import { Status } from "@/components/landing/status";
 import { WhyRebuild } from "@/components/landing/why-rebuild";
@@ -15,6 +16,7 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <Hero />
+        <AboutTemple />
         <HistoryTimeline />
         <Status />
         <WhyRebuild />
