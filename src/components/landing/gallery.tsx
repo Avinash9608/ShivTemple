@@ -25,13 +25,13 @@ const images = [
 
 export function Gallery() {
   return (
-    <section id="gallery" className="py-16">
+    <section id="gallery" className="py-12 md:py-16">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold font-headline text-primary">गैलरी (तस्वीरें)</h2>
-          <p className="text-muted-foreground mt-2">अतीत से भविष्य की एक झलक।</p>
+        <div className="text-center mb-10 md:mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-primary">गैलरी (तस्वीरें)</h2>
+          <p className="text-muted-foreground mt-2 text-base md:text-lg">अतीत से भविष्य की एक झलक।</p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {images.map((image, index) => (
             <Card key={index} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-0">

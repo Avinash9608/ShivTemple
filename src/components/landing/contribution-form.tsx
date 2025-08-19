@@ -58,16 +58,16 @@ export function ContributionForm() {
   }
 
   return (
-    <section id="contribution-form" className="py-16 bg-background/80">
+    <section id="contribution-form" className="py-12 md:py-16 bg-background/80">
       <div className="container mx-auto px-4">
         <Card className="max-w-2xl mx-auto shadow-2xl">
           <CardHeader className="text-center">
-            <CardTitle className="text-3xl font-headline text-primary">योगदान फ़ॉर्म</CardTitle>
+            <CardTitle className="text-2xl md:text-3xl font-headline text-primary">योगदान फ़ॉर्म</CardTitle>
             <CardDescription className="pt-2">आपका हर प्रयास भगवान शिव के चरणों में एक आहुति के समान है।</CardDescription>
           </CardHeader>
           <CardContent>
             <Form {...form}>
-              <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+              <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6 md:space-y-8">
                 <FormField
                   control={form.control}
                   name="name"

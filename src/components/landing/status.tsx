@@ -17,12 +17,12 @@ const developmentImages = [
 
 export function Status() {
   return (
-    <section id="status" className="py-16 bg-background/80">
+    <section id="status" className="py-12 md:py-16 bg-background/80">
         <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto bg-card p-8 rounded-lg shadow-2xl border-t-4 border-primary">
+            <div className="max-w-4xl mx-auto bg-card p-6 md:p-8 rounded-lg shadow-2xl border-t-4 border-primary">
                 <div className="text-center">
-                    <h2 className="text-3xl font-bold font-headline text-primary mb-4">🙏 वर्तमान स्थिति – आपके सहयोग की पुकार 🙏</h2>
-                    <div className="space-y-4 text-lg text-foreground/90 leading-relaxed">
+                    <h2 className="text-2xl md:text-3xl font-bold font-headline text-primary mb-4">🙏 वर्तमान स्थिति – आपके सहयोग की पुकार 🙏</h2>
+                    <div className="space-y-4 text-base md:text-lg text-foreground/90 leading-relaxed">
                         <p>
                             शताब्दियों से अडिग यह पवित्र शिव मंदिर आज समय और परिस्थितियों की मार झेल रहा है। बीते वर्षों में मौसम की मार, समय का असर और आसपास के भारी निर्माण कार्यों ने इसकी नींव को कमजोर कर दिया है। मंदिर का स्तर आसपास की ज़मीन से नीचे हो जाने के कारण, बरसात के दिनों में यहाँ जलभराव की समस्या गंभीर रूप ले लेती है।
                         </p>
@@ -38,9 +38,9 @@ export function Status() {
                     </div>
                 </div>
 
-                <div className="mt-12">
-                    <h3 className="text-2xl font-bold font-headline text-center text-primary mb-6">विकास कार्य की वर्तमान तस्वीरें</h3>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div className="mt-10 md:mt-12">
+                    <h3 className="text-xl md:text-2xl font-bold font-headline text-center text-primary mb-6">विकास कार्य की वर्तमान तस्वीरें</h3>
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-4">
                         {developmentImages.map((image, index) => (
                             <div key={index} className="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
                                 <Image
@@ -60,4 +60,3 @@ export function Status() {
     </section>
   );
 }
-
